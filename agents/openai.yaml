@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short Video Ad Template"
+  short_description: "Create reusable short-video ad templates."
+  default_prompt: "Use this skill to imitate a reference video or render batch short-video ads from a saved template."

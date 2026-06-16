@@ -1,0 +1,34 @@
+{
+  "id": "laoxi-red-box-v1",
+  "name": "Red Box Big Text Lead Ad",
+  "created_from": "Approved iterative sample based on a reference vertical招生/留学广告 video",
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_seconds": 8.73
+  },
+  "visual_style": {
+    "background": "Bright image/video backgrounds with slight push-in motion and 4 fast cuts",
+    "top_badge": "Large red rounded rectangle, white bold text, shadow",
+    "headline": "Two huge lines; first white, second yellow; thick black stroke and drop shadow",
+    "center_box": "Large red rounded rectangle; two white lines vertically centered as a group",
+    "body": "Four large lines; first two white, last two yellow; thick black stroke",
+    "cta": "Tall bottom red bar with white stroked comment instruction"
+  },
+  "timing": {
+    "background_first": "0.00s",
+    "top_badge": "0.70s",
+    "title_line_1": "1.16s",
+    "title_line_2": "1.50s",
+    "center_box": "2.20s",
+    "body_lines": ["3.30s", "3.78s", "4.26s", "4.74s"],
+    "bottom_cta": "5.25s"
+  },
+  "audio": {
+    "default": "assets/default_bgm.m4a",
+    "rights_note": "Bundled for template matching. Confirm rights before commercial distribution or replace with licensed audio."
+  },
+  "copy_schema": "assets/sample_copy_bank.tsv",
+  "renderer": "scripts/render_ad_video.py"
+}
